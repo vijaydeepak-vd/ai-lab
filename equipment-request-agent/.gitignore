@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+data/runtime-store.json
+data/runtime-store.json.tmp
+data/*.tmp
+coverage/
+.DS_Store

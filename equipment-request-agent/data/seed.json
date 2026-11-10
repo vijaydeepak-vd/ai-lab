@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "users": [
+    {
+      "id": "employee-alex",
+      "name": "Alex Morgan",
+      "role": "employee",
+      "department": "Engineering",
+      "email": "alex.morgan@example.test"
+    },
+    {
+      "id": "employee-jordan",
+      "name": "Jordan Lee",
+      "role": "employee",
+      "department": "Design",
+      "email": "jordan.lee@example.test"
+    },
+    {
+      "id": "manager-sam",
+      "name": "Sam Rivera",
+      "role": "manager",
+      "department": "IT Operations",
+      "email": "sam.rivera@example.test"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "laptop-pro",
+      "name": "Developer Laptop",
+      "description": "16-inch developer laptop with 32 GB memory",
+      "category": "Computers",
+      "availableStock": 4,
+      "unitCost": 1680
+    },
+    {
+      "id": "wireless-keyboard",
+      "name": "Wireless Keyboard",
+      "description": "Wireless keyboard with compact layout",
+      "category": "Accessories",
+      "availableStock": 12,
+      "unitCost": 85
+    },
+    {
+      "id": "4k-monitor",
+      "name": "4K Monitor",
+      "description": "27-inch 4K USB-C monitor",
+      "category": "Displays",
+      "availableStock": 0,
+      "unitCost": 420
+    },
+    {
+      "id": "usb-c-dock",
+      "name": "USB-C Dock",
+      "description": "Multiport USB-C dock with dual display output",
+      "category": "Accessories",
+      "availableStock": 5,
+      "unitCost": 210
+    }
+  ],
+  "policies": [
+    {
+      "id": "policy-high-value-equipment",
+      "description": "Equipment costing more than 1000 requires manager approval.",
+      "rule": "unitCost > 1000",
+      "requiresManagerApproval": true
+    },
+    {
+      "id": "policy-standard-equipment",
+      "description": "Standard equipment under the approval threshold can be requested by an employee.",
+      "rule": "unitCost <= 1000",
+      "requiresManagerApproval": false
+    }
+  ],
+  "sessions": [],
+  "workflows": [],
+  "requests": [],
+  "approvals": [],
+  "auditEvents": []
+}
